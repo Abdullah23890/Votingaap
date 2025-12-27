@@ -1,0 +1,15 @@
+
+    .card {
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        }
+
+        .btn-party {
+            font-weight: 700;
+            border-radius: 10px;
+        }
+
+        /* Modal minimal styling, use Bootstrap modal classes */
+        .modal-content {
+            border-radius: 15px;
+        }

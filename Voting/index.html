@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Voting Machine</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+   
+</head>
+
+<body style="background-image: url('asset/back-img.png');background-size: cover;">
+    <div class="container d-flex align-items-center justify-content-center vh-100">
+        <div class="row justify-content-center">
+            <div class="col-12">
+                <div class="card p-4 text-center">
+                    <h2 class="mb-4">Online Voting Machine</h2>
+                    <input type="text" class="form-control mb-3" id="cnic" placeholder="Enter your CNIC">
+                    <input type="number" class="form-control mb-3" id="age" placeholder="Enter your Age">
+
+                    <div class="d-grid gap-2 mb-2">
+                        <button class="btn btn-danger btn-party" onclick="vote(0)">PTI</button>
+                        <button class="btn btn-success btn-party" onclick="vote(1)">TLP</button>
+                        <button class="btn btn-primary btn-party" onclick="vote(2)">MQM</button>
+                        <button class="btn btn-dark btn-party" onclick="showResult()">Show Final Result</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap Modal -->
+    <div class="modal fade" id="voteModal" tabindex="-1" aria-labelledby="voteModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content p-3">
+                <div class="modal-header border-0">
+                    <h5 class="modal-title" id="voteModalLabel">Result</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body" id="modal-message">
+                    <!-- Dynamic Message -->
+                </div>
+                <div class="modal-footer border-0" id="modal-buttons">
+                    <!-- Dynamic buttons -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
